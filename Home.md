@@ -4,5 +4,5 @@ This repository contains the code used in the previous semester to connect two M
 The master branch contains the most up-to-date code which works. It is based on the 'multiple-esp-testing' branch, which is basically the same. All other branches contain the development of the different parts of the code. 
 
 ## Table of Contents
-  [Functional Overview](./functional-overview)
-  [Bluetooth Clients](./bluetooth-clients)
+  [Functional Overview](./functional-overview)  
+  [Bluetooth Clients](./bluetooth-clients)  
