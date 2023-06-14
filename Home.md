@@ -5,5 +5,6 @@ The master branch contains the most up-to-date code which works. It is based on 
 
 ## Table of Contents
   [Functional Overview](./functional-overview)  
+  [Using the System](./using-the-system)
   [Bluetooth Clients](./bluetooth-clients)  
   [Sender](./sender)  
