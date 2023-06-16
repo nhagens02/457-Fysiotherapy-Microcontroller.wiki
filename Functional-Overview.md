@@ -1,8 +1,8 @@
 The project contains three ESP32s (in my case LOLIN32 Lite), which are connected via a common ground and a daisy-chained Serial bus. Starting and stopping measurements is done by a wire running from the sender to the other two ESPs.
-![image](https://github.com/nhagens02/457-Fysiotherapy-Microcontroller/assets/60777761/63f7583a-aa44-4ffa-a745-9b82354747f4)
+![ESP setup](https://github.com/nhagens02/457-Fysiotherapy-Microcontroller/assets/60777761/4e14fc25-2409-4e28-90af-7546c2ed4200)
 Above you can see how the ESPs are connected. All the ground (black) wires are directly connected to each other.  
 The white wires are for the sender (left) to command the other ESPs to start or stop measuring. These wires are connected through a 1k resistor and are connected to pin 5 on all ESPs.  
 The orange wires are for transporting the Serial data. When data is received on the first receiver (right), it gets transmitted from pin 17 to pin 16 on the middle ESP. This is because pin 16 and 17 are a hardware Serial port on this model ESP where 16 is the Rx and 17 is the Tx. Once the data arrives on the middle ESP and data from the sensor it is connected to comes in, it gets combined together and sent to the sender ESP over the Serial bus. The sender on its turn sends it to the dot/sensordata topic of the MQTT broker.
-![Untitled Diagram drawio](https://github.com/nhagens02/457-Fysiotherapy-Microcontroller/assets/60777761/b919f010-ac05-4dcb-bc8d-92e81371bcea)
+![Functional diagram](https://github.com/nhagens02/457-Fysiotherapy-Microcontroller/assets/60777761/094c330a-874a-4649-be9b-aef7fd3a56d4)
 
 All the ESPs get their own power from the Micro USB connector, because daisy-chaining the power to them causes them to bug out and not function reliably if functioning at all.
